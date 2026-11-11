@@ -10,9 +10,8 @@ sobre una instancia **EC2 de AWS Academy**.
 
 ## Diagrama de arquitectura
 
-```mermaid
-(pegar aquí el diagrama)
-```
+<img width="8192" height="4369" alt="Hotel Django Microservices Architecture-2026-11-11-180024" src="https://github.com/user-attachments/assets/6a64c6d0-6674-4763-9277-2375c816a4f0" />
+
 
 ## 1. Infraestructura (AWS + Docker)
 
@@ -88,7 +87,4 @@ falla, la página muestra un mensaje y el resto del sitio sigue funcionando.
 ## 7. Tecnologías
 
 Python 3.11 · Django 5.2 · DRF · Flask 3.1 · gunicorn · Nginx 1.30 · PostgreSQL 17 ·
-Redis 8 · Celery 5.7 · WhiteNoise · Docker Compose · AWS EC2
-
-
-<img width="1174" height="743" alt="image" src="https://github.com/user-attachments/assets/3ec4a707-85ef-4859-9f27-6e6768eec5a7" />
+Redis 8 · Celery 5.7  Docker Compose · AWS EC2
