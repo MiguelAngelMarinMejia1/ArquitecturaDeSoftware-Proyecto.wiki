@@ -10,7 +10,7 @@ sobre una instancia **EC2 de AWS Academy**.
 
 ## Diagrama de arquitectura
 
-<img width="8192" height="4369" alt="Hotel Django Microservices Architecture-2026-11-11-180024" src="https://github.com/user-attachments/assets/6a64c6d0-6674-4763-9277-2375c816a4f0" />
+<img alt="Hotel Django Microservices Architecture-2026-11-11-180024" src="https://github.com/user-attachments/assets/6a64c6d0-6674-4763-9277-2375c816a4f0" />
 
 
 ## 1. Infraestructura (AWS + Docker)
